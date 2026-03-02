@@ -6,6 +6,7 @@ A simple Spring Boot REST API project built for learning and practice purposes.
 - Java
 - Spring Boot
 - Maven
+- lombok
 - REST API
 
 ## 📌 Features
